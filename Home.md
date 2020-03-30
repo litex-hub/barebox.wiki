@@ -6,7 +6,7 @@ On Debian 10 Linux:
 
 ```
 $ sudo apt-get install -y make gcc flex bison gcc-riscv64-linux-gnu
-$ git clone -b 20200314.litex-vexriscv-linux https://github.com/litex-hub/barebox
+$ git clone -b 20200330.litex-vexriscv-linux https://github.com/litex-hub/barebox
 $ cd barebox
 $ make ARCH=riscv litex_linux_defconfig
 $ make ARCH=riscv CROSS_COMPILE=riscv64-linux-gnu-
